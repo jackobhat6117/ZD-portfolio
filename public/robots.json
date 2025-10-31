@@ -1,0 +1,18 @@
+{
+  "schema": "https://www.schema.org/Organization",
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Zewotir Desalegn Alemu",
+  "url": "https://zewotir.com",
+  "image": "https://zewotir.com/profile.jpg",
+  "jobTitle": "PR Strategist, Media Personality, Voice-Over Artist",
+  "email": "hello@zewotir.com",
+  "telephone": "+1-234-567-890",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Addis Ababa",
+    "addressCountry": "ET"
+  },
+  "sameAs": ["https://linkedin.com/in/zewotir", "https://instagram.com/zewotir", "https://twitter.com/zewotir"],
+  "knowsAbout": ["Public Relations", "Media Communication", "Voice-Over", "Storytelling", "Event Hosting"]
+}

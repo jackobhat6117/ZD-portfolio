@@ -1,0 +1,17 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
+# Allow search engines to crawl assets
+Allow: /images/
+Allow: /fonts/
+Allow: /public/
+
+# Specify crawl delay for respectful indexing
+Crawl-delay: 1
+
+# Specify sitemap location
+Sitemap: https://zewotir.com/sitemap.xml
